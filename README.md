@@ -28,7 +28,7 @@ My advisor agents are **clones of the world's best performers** — built on the
 ### How a decision is made
 
 1. **The Board meets** — every task is first put in front of the world's best: what is the risk, what is the scope, what is authorised?
-2. **The clones decide together** — my advisor clones, modelled on those top performers, sit together, debate the task, and agree one direction for the whole team.
+2. **The clones decide together** — before any execution starts, the clones of the world's best performers sit in the Board meeting and decide together: **what to do, how to do it, and how we can achieve it.** Only when they agree one direction does the work begin.
 3. **The team executes** — only then do the agents move, with that direction, inside the scope the Board approved.
 
 No agent acts alone. No work starts without a Board decision.
