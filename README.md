@@ -1,6 +1,6 @@
 # SIDD
 
-### Cyber Security & AI Automation
+### Founder & Builder of CYBER AI — a complete, cyber-based AI working base
 
 > **At 2 AM, while you sleep, an AI agent is trying to break into your system.**
 >
@@ -18,6 +18,8 @@
 **CYBER AI is a complete AI working base — cyber-based.**
 
 It is not one tool, and it is not one agent. It is a full working team of AI agents that thinks first, decides in a board meeting, and only then executes — 24x7.
+
+This was not built in a day. It is months of work — learning from the world's best, building the fleet agent by agent, testing it in the lab, failing, fixing, and building it again — until it could think, decide, and defend on its own.
 
 In 2026, the attacker is no longer a person typing commands. It is an agent. It plans, calls tools, reads files, and delegates to other agents. CYBER AI was built for that world: agent versus agent.
 
