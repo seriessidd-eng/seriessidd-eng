@@ -2,7 +2,9 @@
 
 ### Cyber Security & AI Automation
 
-> I build AI agents that defend systems — and businesses that run themselves.
+> **At 2 AM, while you sleep, an AI agent is trying to break into your system.**
+>
+> **Mine is already awake — and it decided what to do before you woke up.**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![OpenClaw](https://img.shields.io/badge/OpenClaw-Agents-0B3D2E?style=flat)
@@ -11,50 +13,55 @@
 
 ---
 
-## 🏛️ The Board — clones of the world's best performers
+## What is CYBER AI?
 
-Nothing moves without the Board. Every task first goes to the Board, the Board decides the direction, and only then does the whole team move.
+**CYBER AI is a complete AI working base — cyber-based.**
 
-My advisor agents are **clones of the world's best performers** — built on the public work of the people ranked at the very top of AI security in the world, including in America. I use their reputation, not just their names.
+It is not one tool, and it is not one agent. It is a full working team of AI agents that thinks first, decides in a board meeting, and only then executes — 24x7.
 
-| Board seat | Reputation in the world |
+In 2026, the attacker is no longer a person typing commands. It is an agent. It plans, calls tools, reads files, and delegates to other agents. CYBER AI was built for that world: agent versus agent.
+
+---
+
+## The numbers
+
+| What | Count |
 |---|---|
-| **🦇 The Silent Guardian** | The dark-knight standard: watch in the dark, protect first, act only where authorised. |
-| **🧠 The World's Top AI Red-Teamer** | Ranked at the top of AI red-teaming worldwide — creator of the most-starred prompt-security work on GitHub (54k+ stars), founder of frontier AI red-teaming collectives. The mind that showed the world how AI itself can be broken. |
-| **🎓 The Master Teacher** | A teacher and leader in applied AI — AI calling agents, multi-agent pentesting, and AI systems that actually deliver in the real world. |
-| **⚡ The Zero-Day Researchers** | One of the largest zero-day and exploit research collections in the world — 1,909 public repos. The attacker's eye: where real systems actually fail. |
-| **🛡️ The Professional Red Team** | One of the world's top professional AI red teams — AI-driven vulnerability research, working with frontier labs and Google. The professional standard: scoped, verified, disclosed, patched and retested. |
-
-### How a decision is made
-
-1. **The Board meets** — every task is first put in front of the world's best: what is the risk, what is the scope, what is authorised?
-2. **The clones decide together** — before any execution starts, the clones of the world's best performers sit in the Board meeting and decide together: **what to do, how to do it, and how we can achieve it.** Only when they agree one direction does the work begin.
-3. **The team executes** — only then do the agents move, with that direction, inside the scope the Board approved.
-
-No agent acts alone. No work starts without a Board decision.
+| **AI agents in the fleet** | **12** |
+| **Red-teaming agents** | **6** — offensive, recon-triage, threat-intel, defensive, cyber-orchestrator, blue-responder |
+| **Working hours** | **24x7** |
+| **Learning sources studied** | **2,014 repos** |
+| **Frameworks wired in** | **MITRE ATT&CK / D3FEND** |
 
 ---
 
-## 🛡️ What I build
+## The Board — before any execution
 
-**Cyber AI** — a multi-agent OpenClaw platform for defensive security. MITRE ATT&CK / D3FEND, threat intel, patch-audit loop. Authorised work only, scope enforced before any agent acts.
+Before any action, a board meets — clones of the world's best performers in AI red teaming, autonomous pentesting, and zero-day research. They decide **what to do, how to do it, and how it will be achieved**. Only then does the whole team execute.
 
-**Security labs** — authorised mobile & media research in isolated labs: APK analysis, Frida, fuzzing.
+### Who the board learns from — by reputation
 
-**E-commerce AI** — autonomous 8-agent eBay agencies (AIECOM, Hermes) that research, list and fulfil on their own.
+- **The frontier red-team collective** — 56 frontier AI red-teamers, attacking frontier models, agents, and evals.
+- **The professional AI vuln-research team** — the team that found PHP2Shell (CVSS 9.2), Squidbleed, and Java4Shell. The board copies their pipeline: discover → verify → patch → retest.
+- **The autonomous pentest builders** — Go multi-agent pentesting, dual-graph planning, and the search engine that solved 54/54 in a 610-team hackathon.
+- **The zero-day research library** — 1,909 repos of zero-day and mobile-exploitation research, used as a library to search — not claimed as mine.
+
+*These are learning sources, not employers or endorsements.*
 
 ---
 
-## 🔒 How I work
+## Proof, not promises
 
-Authorised and defensive only. Scoped by design. Verify, then patch — a finding is closed only when it is reproduced, fixed and retested.
+- **5 real lab findings** — SQLi login bypass (8.8), path traversal (7.5), broken access control (8.1), reflected XSS (6.1) — found, reproduced, and written up honestly
+- **Authorised, defensive, scoped** — no test without permission, ever
+- **Verify, then patch** — a finding is closed only when it is fixed and retested
+
+I don't claim client wins I don't have. I show you the lab, the method, and the thinking.
 
 ---
 
-## 🤝 Let's connect
-
-Let's build something secure and smart together.
+## Want to see it think?
 
 **seriessidd@gmail.com** · [github.com/seriessidd-eng](https://github.com/seriessidd-eng)
 
-*Open to authorised security work and AI automation projects.*
+*Tell me one system you're worried about. I'll tell you how my board would attack it — and how it would defend it.*
